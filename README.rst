@@ -1,7 +1,7 @@
 This is Python version 3.15.2
 =============================
 
-.. image:: https://github.com/sidlovescoding/Cpython/actions/workflows/sid-python.yml/badge.svg?branch=sid-python-3.15
+.. image:: https://github.com/sidlovescoding/Cpython/actions/workflows/sid-python.yml/badge.svg?branch=sid-python
    :alt: sid-python build status on GitHub Actions
    :target: https://github.com/sidlovescoding/Cpython/actions/workflows/sid-python.yml
 
@@ -96,7 +96,7 @@ Documentation fixes for ``os.remove()`` (gh-121509),
 Testing
 ^^^^^^^
 
-Every push to the ``sid-python-3.15`` branch builds it and runs the full test
+Every push to the ``sid-python`` branch builds it and runs the full test
 suite on Linux, macOS and Windows (``.github/workflows/sid-python.yml``).
 
 
